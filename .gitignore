@@ -1,13 +1,29 @@
+# Python
 .venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
 
+# Environment
 .env
 
-__pycache__/
-
-*.pyc
-
-logs/
-
+# IDE
 .vscode/
-
 .idea/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated data
+data/raw/
+data/markdown/
+
+# Runtime state 
+data/state/*.json
+!data/state/.gitkeep
