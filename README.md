@@ -42,8 +42,6 @@ data/
 ├── metadata/
 └── state/
 
-logs/
-
 Dockerfile
 requirements.txt
 README.md
@@ -219,17 +217,13 @@ Execution schedule:
 
 # Screenshots
 
-## Railway Cron
+### Railway Cron
 
-```
-docs/Cron.jpg
-```
+![Railway Cron](docs/Cron.jpg)
 
-## Sample Job Log
+### Sample Job Log
 
-```
-docs/Logs.jpg
-```
+![Sample Job Log](docs/Logs.jpg)
 
 ---
 
